@@ -2,7 +2,7 @@
 
 Copyright © 2026 [MhDTam](https://github.com/MhDTam). All rights reserved.
 
-SonicDoc is proprietary software. The application source code is not
+Sonic Reader is proprietary software. The application source code is not
 published in this repository and is not licensed as open source. Official
 release binaries are provided for installation and use. Publishing a binary,
 screenshot or description does not grant a license to reproduce the application

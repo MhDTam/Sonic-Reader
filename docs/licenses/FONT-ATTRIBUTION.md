@@ -2,7 +2,7 @@
 
 Fonts retain their original rights and license conditions. IBM Plex is provided
 under SIL OFL 1.1; its full license accompanies this repository. Microsoft font
-families and Thmanyah Serif are not relicensed as open-source fonts by SonicDoc.
+families and Thmanyah Serif are not relicensed as open-source fonts by Sonic Reader.
 The publisher confirms permission to include the supplied fonts with attribution.
 This attribution is not a standalone font redistribution license or a substitute
 for the rights holders' permission. Standalone font files are not distributed in

@@ -9,7 +9,7 @@ body:
     id: build
     attributes:
       label: App version and build / إصدار التطبيق ورقم البناء
-      placeholder: "1.0.0 / 16132"
+      placeholder: "1.0.0 / 16131"
     validations:
       required: true
   - type: input

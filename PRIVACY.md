@@ -1,6 +1,6 @@
 # Privacy information
 
-**Applies to:** SonicDoc public distribution, version 1.0.0 / build 16132.
+**Applies to:** Sonic Reader public distribution, version 1.0.0 / build 16131.
 
 [العربية](PRIVACY.ar.md)
 
@@ -9,7 +9,7 @@
 PDF reading, local annotations, notes, bookmarks, library records and reading
 position are handled on the device. Files you import or export and app settings
 remain in device storage unless you choose an online or sharing feature.
-Offline reading does not require a SonicDoc account.
+Offline reading does not require a Sonic Reader account.
 
 Storage access supports document discovery/import and saving exports. Where
 broad file access is offered for device-wide discovery, Android controls that

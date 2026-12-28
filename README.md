@@ -1,11 +1,11 @@
-<p align="center"><img src="docs/images/banner.svg" alt="SonicDoc — Read. Mark. Remember." width="100%"></p>
+<p align="center"><img src="docs/images/banner.svg" alt="Sonic Reader — Read. Mark. Remember." width="100%"></p>
 
 <p align="center"><strong>A focused Android workspace for documents, reading and ideas.</strong></p>
-<p align="center"><a href="README.ar.md">العربية</a> · <strong>English</strong> · <a href="https://github.com/MhDTam/SonicDoc/releases/latest">Download</a> · <a href="https://github.com/MhDTam/SonicDoc/issues/new/choose">Report a problem</a></p>
+<p align="center"><a href="README.ar.md">العربية</a> · <strong>English</strong> · <a href="https://github.com/MhDTam/Sonic-Reader/releases/latest">Download</a> · <a href="https://github.com/MhDTam/Sonic-Reader/issues/new/choose">Report a problem</a></p>
 
 **Android 7.0+** · **Arabic & English** · **Offline PDF reading** · **Proprietary application**
 
-SonicDoc brings your documents, annotations and page-linked notes into one calm workspace. Read a PDF, mark an idea, and return to the exact page when you need it.
+Sonic Reader brings your documents, annotations and page-linked notes into one calm workspace. Read a PDF, mark an idea, and return to the exact page when you need it.
 
 This is the official **downloads and documentation** repository. The application's source code is private and is not published here.
 
@@ -28,8 +28,8 @@ All screenshots use synthetic demonstration documents. [See the Arabic interface
 
 ## Download and install
 
-1. Open [the latest release](https://github.com/MhDTam/SonicDoc/releases/latest).
-2. Download **`SonicDoc-1.0.0-16132.apk`** from **Assets**.
+1. Open [the latest release](https://github.com/MhDTam/Sonic-Reader/releases/latest).
+2. Download **`Sonic-Reader-1.0.0-16131.apk`** from **Assets**.
 3. Open the APK on an Android device running **Android 7.0 or newer**. Android may ask you to allow installation from the browser or file manager you chose.
 
 The universal APK includes **arm64-v8a**, **armeabi-v7a** and **x86_64**. A `SHA256SUMS.txt` file accompanies the release for integrity verification.
@@ -46,7 +46,7 @@ The public APK includes **no private conversion endpoint, account, or access tok
 
 ## Feedback and support
 
-Use [GitHub Issues](https://github.com/MhDTam/SonicDoc/issues/new/choose) for reproducible bugs, usability feedback and translation suggestions. Include your Android version, app build number and steps to reproduce.
+Use [GitHub Issues](https://github.com/MhDTam/Sonic-Reader/issues/new/choose) for reproducible bugs, usability feedback and translation suggestions. Include your Android version, app build number and steps to reproduce.
 
 Please use a synthetic sample and redact screenshots. **Do not post private documents, passwords, access tokens, or personal account information.**
 
@@ -54,10 +54,10 @@ Please use a synthetic sample and redact screenshots. **Do not post private docu
 
 Copyright © 2026 [MhDTam](https://github.com/MhDTam). All rights reserved.
 
-SonicDoc is **closed-source, proprietary software**. Publishing its official APK and documentation does not release the application source code or grant an open-source license. See [LICENSE.md](LICENSE.md).
+Sonic Reader is **closed-source, proprietary software**. Publishing its official APK and documentation does not release the application source code or grant an open-source license. See [LICENSE.md](LICENSE.md).
 
 Third-party libraries and fonts retain their own licenses and rights. Font credits include **IBM Plex Sans Arabic (IBM)**, the included **Microsoft font families and their respective rights holders**, and **Thmanyah Serif (ثمانية)**. See [third-party notices](THIRD_PARTY_NOTICES.md) and the full notices supplied with each release.
 
 ## Release notes
 
-[1.0.0 · build 16132](docs/CHANGELOG.md) — SonicDoc public-distribution edition with steady reading controls, improved mixed-script selection and no private cloud-service configuration.
+[1.0.0 · build 16131](docs/CHANGELOG.md) — bilingual public-distribution edition with steady reading controls, improved mixed-script selection and no private cloud-service configuration.

@@ -1,6 +1,6 @@
 # Third-party notices / ⁧إشعارات المكوّنات الخارجية⁩
 
-The SonicDoc application is proprietary. Third-party components keep their
+The Sonic Reader application is proprietary. Third-party components keep their
 own licenses, independent of the application's copyright notice.
 
 | Component | Rights / license reference |
@@ -17,6 +17,6 @@ own licenses, independent of the application's copyright notice.
 The release supplies full collected notices as `THIRD_PARTY_NOTICES.txt`. Font
 attribution and permission do not grant a general license to extract or
 redistribute standalone third-party font files. No third-party owner is implied
-to sponsor or endorse SonicDoc.
+to sponsor or endorse Sonic Reader.
 
 ⁧التطبيق مغلق المصدر، لكن المكتبات والخطوط الخارجية تبقى خاضعة لتراخيصها وحقوق أصحابها. تتوفر الإشعارات الكاملة مع الإصدار، وتفاصيل نسب الخطوط في الروابط أعلاه. لا يعني ذكر المكوّنات أو أصحابها وجود رعاية أو تأييد للتطبيق.⁩
