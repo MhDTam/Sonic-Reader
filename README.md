@@ -1,63 +1,60 @@
-<p align="center"><img src="docs/images/banner.svg" alt="Sonic Reader — Read. Mark. Remember." width="100%"></p>
+<p align="center"><img src="docs/images/hero-wide-en.png" alt="Sonic Reader 2.0 — Reading Elevated" width="100%"></p>
 
-<p align="center"><strong>A focused Android workspace for documents, reading and ideas.</strong></p>
-<p align="center"><a href="README.ar.md">العربية</a> · <strong>English</strong> · <a href="https://github.com/MhDTam/Sonic-Reader/releases/latest">Download</a> · <a href="https://github.com/MhDTam/Sonic-Reader/issues/new/choose">Report a problem</a></p>
+<p align="center"><strong>A fast, calm Android workspace for PDF, Office documents, annotations, and study notes.</strong></p>
+<p align="center"><a href="README.ar.md">العربية</a> · <strong>English</strong> · <a href="https://github.com/MhDTam/Sonic-Reader/releases/latest">Download v2.0.0</a> · <a href="https://github.com/MhDTam/Sonic-Reader/issues/new/choose">Report a problem</a></p>
 
-**Android 7.0+** · **Arabic & English** · **Offline PDF reading** · **Proprietary application**
+**Android 7.0+** · **Arabic & English** · **Offline PDF & Office Conversion** · **Closed-source application**
 
-Sonic Reader brings your documents, annotations and page-linked notes into one calm workspace. Read a PDF, mark an idea, and return to the exact page when you need it.
+Sonic Reader 2.0 brings your PDFs, EPUBs, Office documents, annotations, bookmarks, and page-linked notes into one refined workspace engineered for instant speed, low memory usage, and comfortable long-form reading.
 
 This is the official **downloads and documentation** repository. The application's source code is private and is not published here.
 
 ## A look inside
 
-| Your library | Focused reading | Notes tied to the page |
+| Library & Reading | Markup & Notes | Bookmarks & Export |
 | :---: | :---: | :---: |
-| <img src="docs/images/library-en.png" alt="Document library with demonstration PDFs" width="240"> | <img src="docs/images/reader-en.png" alt="PDF reader with its annotation toolbar" width="240"> | <img src="docs/images/notes-en.png" alt="Notes connected to demonstration document pages" width="240"> |
+| <img src="docs/images/01_hero_en.png" alt="Sonic Reader 2.0 Library" width="240"> | <img src="docs/images/02_annotate_en.png" alt="PDF reader with highlights, shapes and pen tools" width="240"> | <img src="docs/images/03_bookmarks_notes_en.png" alt="Bookmarks grouped by document" width="240"> |
 
-All screenshots use synthetic demonstration documents. [See the Arabic interface and more screens →](docs/SCREENSHOTS.md)
+| Office to PDF | Color E-Ink & Modes | Quiet Night Theme |
+| :---: | :---: | :---: |
+| <img src="docs/images/04_office_convert_en.png" alt="Instant offline and cloud Office conversion" width="240"> | <img src="docs/images/05_reading_modes_en.png" alt="Color E-Ink and eye-comfort reading modes" width="240"> | <img src="docs/images/06_quiet_night_en.png" alt="Quiet Night midnight dark theme" width="240"> |
 
-## What you can do
+[See the Arabic showcase, Pages Grid, and Duplex Print Studio →](docs/SCREENSHOTS.md)
 
-- **Read comfortably:** continuous PDF reading, zoom, search, page navigation and reading-position memory.
-- **Keep the page steady:** show or hide both reading toolbars with a smooth transition that preserves your scroll position and zoom.
-- **Work with text:** select Arabic and English text, copy passages and highlight useful ideas. Online translation is available when requested.
-- **Annotate your documents:** pen, shapes, text, highlights, underlines, sticky notes and signatures.
-- **Build a notebook:** keep notes and bookmarks connected to their document and page; search and export them.
-- **Make the workspace yours:** Arabic/RTL and English/LTR interfaces, multiple themes, favorites and library views.
+## What's new in 2.0.0
+
+- **Redesigned Sculpted Interface:** Fluid wave-crest header, tactile book covers, refined file-type pills (`PDF`, `DOC`, `EPUB`, `Reading`, `Favorites`), multi-select actions, and smooth gradual step-by-step Back navigation.
+- **High-Speed Rendering & Sharp Zoom:** Ultra-fast rendering on 300+ page documents, low-memory sliding page cache, and razor-sharp zoom clarity.
+- **Color E-Ink & Reading Modes:** True Color E-Ink, Paper, Sepia, Eye Comfort, Dark, Twilight, Inverted, Glare Reduction, live optical brightness control, and Quiet Night dark theme.
+- **Complete Annotation Suite:** Fluid pen, highlighter, precision shapes, text overlays, sticky notes with titles, saved signatures, laser pointer, accurate Arabic & English text selection, and undo/redo.
+- **Bookmarks & Formatted Export:** Bookmarks and notes grouped neatly by document with pinning, search, and formatted PDF export featuring the app mark.
+- **2-Page Spread Grid & Duplex Print Studio:** Jump instantly via 2-up / 3-up page thumbnails, compress PDFs with quality presets, and print single-sided or two-sided (long-edge / short-edge duplex).
+- **Offline & Cloud Office Conversion:** Convert `DOCX`, `XLSX`, and `PPTX` privately offline (supporting Arabic RTL, images, tables, and widescreen slides), with optional high-fidelity cloud conversion for legacy `DOC`/`XLS`/`PPT` and complex layouts.
 
 ## Download and install
 
 1. Open [the latest release](https://github.com/MhDTam/Sonic-Reader/releases/latest).
-2. Download **`Sonic-Reader-1.0.0-16131.apk`** from **Assets**.
-3. Open the APK on an Android device running **Android 7.0 or newer**. Android may ask you to allow installation from the browser or file manager you chose.
+2. Download **`Sonic-Reader-2.0.0-16200-arm64.apk`** (recommended for modern 64-bit Android phones, ~11 MB) or **`Sonic-Reader-2.0.0-16200-universal.apk`** (~20 MB) from **Assets**.
+3. Open the APK on an Android device running **Android 7.0 or newer**.
 
-The universal APK includes **arm64-v8a**, **armeabi-v7a** and **x86_64**. A `SHA256SUMS.txt` file accompanies the release for integrity verification.
+A `SHA256SUMS.txt` file accompanies the release for integrity verification.
 
-Public releases have their own signing identity. Development/preview builds signed with another key cannot be updated in place. If Android reports a signature conflict, preserve/export your documents and notes before changing installations.
+## Privacy & offline-first design
 
-## Online features, clearly separated
-
-PDF reading, local annotations and notes work offline. **Translation** sends the selected text to Google when you request it. **Optional cloud Office conversion** sends a chosen document to the conversion service you configure, after the app's cloud-upload consent. It requires that service's own access credentials and internet access.
-
-The public APK includes **no private conversion endpoint, account, or access token**. Cloud conversion is disabled by default. Basic local conversion is available for supported DOCX, XLSX and PPTX content; layout fidelity varies by document. The public release does not include a hosted conversion-service subscription or guarantee.
+PDF reading, annotations, bookmarks, notes, Safe Vault, and offline Office conversion run **100% locally on your device**. Optional online features (on-demand translation and optional high-fidelity cloud Office conversion) run only when you request them, and temporary conversion files are automatically deleted immediately after creating your PDF.
 
 [Read the privacy information →](PRIVACY.md)
 
 ## Feedback and support
 
-Use [GitHub Issues](https://github.com/MhDTam/Sonic-Reader/issues/new/choose) for reproducible bugs, usability feedback and translation suggestions. Include your Android version, app build number and steps to reproduce.
-
-Please use a synthetic sample and redact screenshots. **Do not post private documents, passwords, access tokens, or personal account information.**
+Use [GitHub Issues](https://github.com/MhDTam/Sonic-Reader/issues/new/choose) for reproducible bugs, usability feedback, and translation suggestions. **Do not post private documents, passwords, or personal account information.**
 
 ## Rights and credits
 
 Copyright © 2026 [MhDTam](https://github.com/MhDTam). All rights reserved.
 
-Sonic Reader is **closed-source, proprietary software**. Publishing its official APK and documentation does not release the application source code or grant an open-source license. See [LICENSE.md](LICENSE.md).
-
-Third-party libraries and fonts retain their own licenses and rights. Font credits include **IBM Plex Sans Arabic (IBM)**, the included **Microsoft font families and their respective rights holders**, and **Thmanyah Serif (ثمانية)**. See [third-party notices](THIRD_PARTY_NOTICES.md) and the full notices supplied with each release.
+Sonic Reader is **closed-source, proprietary software**. See [LICENSE.md](LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Release notes
 
-[1.0.0 · build 16131](docs/CHANGELOG.md) — bilingual public-distribution edition with steady reading controls, improved mixed-script selection and no private cloud-service configuration.
+[2.0.0 · build 16200](docs/CHANGELOG.md) — major 2.0 release with redesigned interface, Color E-Ink reading modes, duplex Print Studio, offline & cloud Office conversion, 2-up Pages Grid, and gradual Back navigation.

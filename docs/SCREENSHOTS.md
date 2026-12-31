@@ -1,15 +1,16 @@
 # Screenshots / ⁧صور التطبيق⁩
 
-The screens below use the app's official blue default theme and original S logo.
-They are rendered from the app's UI with synthetic demonstration documents and
-contain no personal library, account or service configuration.
+Full bilingual 2.0.0 showcase featuring real Sonic Reader screens in both English (LTR) and Arabic (RTL).
 
-⁧تعرض الصور المظهر الأزرق الأساسي وشعار S الأصلي للتطبيق، بمستندات عرض مصطنعة، دون مكتبة شخصية أو حسابات أو إعدادات خدمة خاصة.⁩
+⁧معرض صور الإصدار 2.0.0 الكامل بلقطات التطبيق الحقيقية بالواجهتين العربية والإنكليزية.⁩
 
-| Screen | English | العربية |
+| Feature / الميزة | English | العربية |
 | --- | :---: | :---: |
-| Library / المكتبة | <img src="images/library-en.png" alt="English document library" width="250"> | <img src="images/library-ar.png" alt="مكتبة المستندات بالعربية" width="250"> |
-| Reader / القارئ | <img src="images/reader-en.png" alt="English PDF reading workspace" width="250"> | <img src="images/reader-ar.png" alt="واجهة قراءة PDF بالعربية" width="250"> |
-| Unobstructed reading / إخفاء الأشرطة | <img src="images/focus-en.png" alt="PDF with the controls hidden" width="250"> | <img src="images/focus-ar.png" alt="المستند بعد إخفاء الأشرطة" width="250"> |
-| Notes / الملاحظات | <img src="images/notes-en.png" alt="Page-linked notes in English" width="250"> | <img src="images/notes-ar.png" alt="ملاحظات مرتبطة بالصفحات بالعربية" width="250"> |
-| Settings / الإعدادات | <img src="images/settings-en.png" alt="Language and appearance settings" width="250"> | <img src="images/settings-ar.png" alt="إعدادات اللغة والمظهر" width="250"> |
+| Library Hero / المكتبة | <img src="images/01_hero_en.png" alt="English library hero" width="260"> | <img src="images/01_hero_ar.png" alt="مكتبة المستندات بالعربية" width="260"> |
+| Markup & Notes / التخطيط والملاحظات | <img src="images/02_annotate_en.png" alt="English PDF annotations" width="260"> | <img src="images/02_annotate_ar.png" alt="التظليل والملاحظات بالعربية" width="260"> |
+| Bookmarks & Saved / العلامات والمحفوظات | <img src="images/03_bookmarks_notes_en.png" alt="English bookmarks grouped by book" width="260"> | <img src="images/03_bookmarks_notes_ar.png" alt="المحفوظات والعلامات المرجعية بالعربية" width="260"> |
+| Office to PDF / تحويل الأوفيس | <img src="images/04_office_convert_en.png" alt="English Office to PDF conversion" width="260"> | <img src="images/04_office_convert_ar.png" alt="تحويل ملفات الأوفيس بالعربية" width="260"> |
+| Color E-Ink & Modes / الحبر الإلكتروني | <img src="images/05_reading_modes_en.png" alt="English Color E-Ink reading modes" width="260"> | <img src="images/05_reading_modes_ar.png" alt="أوضاع القراءة والحبر الإلكتروني بالعربية" width="260"> |
+| Quiet Night / الليل الهادئ | <img src="images/06_quiet_night_en.png" alt="English Quiet Night theme" width="260"> | <img src="images/06_quiet_night_ar.png" alt="ثيم الليل الهادئ بالعربية" width="260"> |
+| Pages Grid / العرض الشبكي | <img src="images/07_pages_grid_en.png" alt="English 2-up Pages Grid" width="260"> | <img src="images/07_pages_grid_ar.png" alt="العرض الشبكي لصفحتين بالعربية" width="260"> |
+| Duplex Print Studio / الطباعة على وجهين | <img src="images/08_duplex_print_en.png" alt="English Duplex Print Studio" width="260"> | <img src="images/08_duplex_print_ar.png" alt="استوديو الطباعة على وجهين بالعربية" width="260"> |
