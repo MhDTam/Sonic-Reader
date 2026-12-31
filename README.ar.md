@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/images/hero-wide-ar.png" alt="Sonic Reader 2.0 — قراءة بمستوى ثاني" width="100%"></p>
 
-⁧**العربية** · [English](README.md) · [تحميل الإصدار 2.0.0](https://github.com/MhDTam/Sonic-Reader/releases/latest) · [الإبلاغ عن مشكلة](https://github.com/MhDTam/Sonic-Reader/issues/new/choose)⁩
+⁧**العربية** · [English](README.md) · [**Google Play**](https://play.google.com/store/apps/details?id=com.sonicdoc.sonic_doc) · [تحميل الإصدار 2.0.0](https://github.com/MhDTam/Sonic-Reader/releases/latest) · [سونيكا](https://sonicaa.com/#/item/sonicdoc) · [الإبلاغ عن مشكلة](https://github.com/MhDTam/Sonic-Reader/issues/new/choose)⁩
 
 ⁧**Android 7.0 فأحدث** · **واجهة عربية وإنكليزية** · **قراءة وتحويل محلي دون إنترنت** · **تطبيق مغلق المصدر**⁩
 
