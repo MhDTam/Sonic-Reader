@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero-wide-en.png" alt="Sonic Reader 2.0 — Reading Elevated" width="100%"></p>
 
 <p align="center"><strong>A fast, calm Android workspace for PDF, Office documents, annotations, and study notes.</strong></p>
-<p align="center"><a href="README.ar.md">العربية</a> · <strong>English</strong> · <a href="https://github.com/MhDTam/Sonic-Reader/releases/latest">Download v2.0.0</a> · <a href="https://github.com/MhDTam/Sonic-Reader/issues/new/choose">Report a problem</a></p>
+<p align="center"><a href="README.ar.md">العربية</a> · <strong>English</strong> · <a href="https://play.google.com/store/apps/details?id=com.sonicdoc.sonic_doc"><strong>Google Play</strong></a> · <a href="https://github.com/MhDTam/Sonic-Reader/releases/latest">Download v2.0.0</a> · <a href="https://sonicaa.com/#/item/sonicdoc">Sonica</a> · <a href="https://github.com/MhDTam/Sonic-Reader/issues/new/choose">Report a problem</a></p>
 
 **Android 7.0+** · **Arabic & English** · **Offline PDF & Office Conversion** · **Closed-source application**
 
